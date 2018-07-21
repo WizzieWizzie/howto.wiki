@@ -1,4 +1,4 @@
-# Autism
+## Autism
 
 Some of our students are on the autism spectrum. We recommend volunteers to familiarise themselves with this condition to better serve students.
 
