@@ -1,4 +1,4 @@
-# Scratch (from Usborne "Coding for beginners using Scratch" book)
+### Usborne "Coding for beginners using Scratch" book
 
 All code can be found here, from starting assets to the finished games:
 https://scratch.mit.edu/users/Usborne/projects/
